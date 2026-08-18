@@ -1,0 +1,1 @@
+let count=0,total=0;function add(p){count++;total+=p;document.getElementById('count').textContent=count;alert('Added to bag\nItems: '+count+'\nTotal: ₹'+total)}function showCart(){alert(count?'Bag: '+count+' item(s)\nTotal: ₹'+total:'Your bag is empty.')}

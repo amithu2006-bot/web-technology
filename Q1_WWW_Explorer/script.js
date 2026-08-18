@@ -1,0 +1,1 @@
+document.querySelectorAll('.route div').forEach((el,i)=>{el.addEventListener('click',()=>alert('Network step '+(i+1)+' selected'));});
